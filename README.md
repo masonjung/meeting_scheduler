@@ -16,7 +16,7 @@ A Python package for finding available meeting slots based on participant schedu
 Clone this repository and install locally:
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/masonjung/meeting_scheduler
 cd meeting-scheduler
 pip install -e .
 ```
