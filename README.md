@@ -1,3 +1,6 @@
+
+<img width="333" height="333" alt="image" src="https://github.com/user-attachments/assets/e87c99bf-9532-46d4-868c-887d577087ef" />
+
 # Meeting Scheduler
 
 A Python package for finding available meeting slots based on participant schedules.
